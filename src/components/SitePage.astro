@@ -1,0 +1,20 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import Header from './Header.jsx';
+import { Hero, Services, About, Process, Contact, Footer } from './Sections.jsx';
+import content from '../data/content.json';
+const { lang } = Astro.props;
+const copy = content[lang as keyof typeof content];
+const year = new Date().getFullYear();
+---
+<SiteLayout lang={lang} copy={copy}>
+  <Header client:load lang={lang} copy={copy} />
+  <main id="main-content">
+    <Hero copy={copy} />
+    <Services copy={copy} />
+    <About copy={copy} />
+    <Process copy={copy} />
+    <Contact copy={copy} />
+  </main>
+  <Footer copy={copy} year={year} />
+</SiteLayout>

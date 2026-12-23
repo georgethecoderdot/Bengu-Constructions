@@ -1,0 +1,244 @@
+{
+  "el": {
+    "nav": [
+      {
+        "id": "services",
+        "label": "ΥΠΗΡΕΣΙΕΣ"
+      },
+      {
+        "id": "about",
+        "label": "Η ΕΤΑΙΡΕΙΑ"
+      },
+      {
+        "id": "process",
+        "label": "ΠΩΣ ΔΟΥΛΕΥΟΥΜΕ"
+      },
+      {
+        "id": "contact",
+        "label": "ΕΠΙΚΟΙΝΩΝΙΑ"
+      }
+    ],
+    "hero": {
+      "kicker": "ΚΑΤΑΣΚΕΥΕΣ • ΑΝΑΚΑΙΝΙΣΕΙΣ • ΤΕΧΝΙΚΕΣ ΕΡΓΑΣΙΕΣ",
+      "prefix": "Χτίζουμε με ",
+      "accent": "ποιότητα.",
+      "second": "Δημιουργούμε με συνέπεια.",
+      "description": "Η BENGU CONSTRUCTIONS αναλαμβάνει τεχνικές εργασίες και ανακαινίσεις με έμφαση στη σωστή δουλειά, τη λεπτομέρεια και την αξιόπιστη συνεργασία.",
+      "quote": "ΖΗΤΗΣΤΕ ΠΡΟΣΦΟΡΑ",
+      "contact": "ΜΙΛΗΣΤΕ ΜΑΖΙ ΜΑΣ"
+    },
+    "services": {
+      "kicker": "ΤΙ ΑΝΑΛΑΜΒΑΝΟΥΜΕ",
+      "title": "Υπηρεσίες κατασκευής & ανακαίνισης",
+      "description": "Λύσεις για το σπίτι και τον επαγγελματικό σας χώρο, από επιμέρους εργασίες έως ολοκληρωμένες ανακαινίσεις.",
+      "items": [
+        {
+          "number": "01 / TILING",
+          "title": "Τοποθέτηση πλακιδίων",
+          "description": "Τοποθέτηση πλακιδίων σε μπάνια, κουζίνες, δάπεδα και επενδύσεις."
+        },
+        {
+          "number": "02 / BATHROOMS",
+          "title": "Ανακαινίσεις μπάνιου",
+          "description": "Αναδιαμόρφωση μπάνιου και συντονισμός των απαραίτητων τεχνικών εργασιών."
+        },
+        {
+          "number": "03 / INSULATION",
+          "title": "Θερμοπρόσοψη & μονώσεις",
+          "description": "Εργασίες εξωτερικής θερμομόνωσης και στεγάνωσης, ανάλογα με τις ανάγκες του κτιρίου."
+        },
+        {
+          "number": "04 / MASONRY",
+          "title": "Τοιχοποιίες & επιχρίσματα",
+          "description": "Κατασκευές και επισκευές τοιχοποιίας, προετοιμασία και αποκατάσταση επιφανειών."
+        },
+        {
+          "number": "05 / WATERPROOFING",
+          "title": "Στεγανοποιήσεις",
+          "description": "Αντιμετώπιση προβλημάτων υγρασίας και προστασία επιφανειών από το νερό."
+        },
+        {
+          "number": "06 / RENOVATION",
+          "title": "Γενικές ανακαινίσεις",
+          "description": "Τεχνικές εργασίες και αναβαθμίσεις χώρων με βάση τις ανάγκες και τον προϋπολογισμό σας."
+        }
+      ]
+    },
+    "about": {
+      "kicker": "BENGU CONSTRUCTIONS",
+      "title": "Κάθε έργο αξίζει σωστή δουλειά.",
+      "description": "Στόχος μας είναι να προσφέρουμε πρακτικές λύσεις, καθαρή συνεννόηση και προσεγμένη εκτέλεση σε κάθε εργασία. Ξεκινάμε με συζήτηση για τις ανάγκες σας και προχωράμε με ξεκάθαρο πλάνο.",
+      "features": [
+        "Συνεννόηση πριν από την έναρξη",
+        "Προσεκτική επιλογή λύσεων και υλικών",
+        "Επικοινωνία σε κάθε στάδιο του έργου"
+      ],
+      "statement": "Η ποιότητα φαίνεται στη λεπτομέρεια.",
+      "detail": "Πείτε μας τι χρειάζεστε και θα συζητήσουμε μαζί την κατάλληλη λύση για τον χώρο σας."
+    },
+    "process": {
+      "kicker": "ΑΠΟ ΤΗΝ ΠΡΩΤΗ ΕΠΑΦΗ ΕΩΣ ΤΗΝ ΟΛΟΚΛΗΡΩΣΗ",
+      "title": "Απλά και οργανωμένα.",
+      "items": [
+        {
+          "number": "01",
+          "title": "Επικοινωνία",
+          "description": "Μας περιγράφετε την εργασία και τις ανάγκες του χώρου σας."
+        },
+        {
+          "number": "02",
+          "title": "Εκτίμηση & προσφορά",
+          "description": "Συζητάμε τις επιλογές και διαμορφώνουμε την προσφορά."
+        },
+        {
+          "number": "03",
+          "title": "Υλοποίηση",
+          "description": "Προχωράμε στις εργασίες με συνεννόηση και προσοχή στη λεπτομέρεια."
+        }
+      ]
+    },
+    "contact": {
+      "kicker": "ΕΠΙΚΟΙΝΩΝΗΣΤΕ ΜΑΖΙ ΜΑΣ",
+      "title": "Έχετε ένα έργο στο μυαλό σας;",
+      "description": "Στείλτε μας μήνυμα για να συζητήσουμε την εργασία σας και να ζητήσετε προσφορά.",
+      "phoneLabel": "Τηλέφωνο / WhatsApp",
+      "button": "ΣΤΕΙΛΤΕ ΜΗΝΥΜΑ",
+      "note": "Εξυπηρέτηση κατόπιν συνεννόησης."
+    },
+    "footer": {
+      "rights": "Με επιφύλαξη παντός δικαιώματος.",
+      "tagline": "Κατασκευές • Ανακαινίσεις • Τεχνικές εργασίες"
+    },
+    "menu": "Μενού",
+    "close": "Κλείσιμο μενού",
+    "skip": "Μετάβαση στο περιεχόμενο",
+    "area": "Θεσσαλονίκη και γύρω περιοχές",
+    "slogan": "Χτίζουμε το αύριο…",
+    "language": "English",
+    "whatsappMessage": "Γειά σας, θα ήθελα να ζητήσω προσφορά.",
+    "phone": "Κλήση",
+    "metaTitle": "BENGU CONSTRUCTIONS | Κατασκευές & Ανακαινίσεις",
+    "metaDescription": "BENGU CONSTRUCTIONS — Κατασκευές, ανακαινίσεις και τεχνικές εργασίες στη Θεσσαλονίκη και τις γύρω περιοχές."
+  },
+  "en": {
+    "nav": [
+      {
+        "id": "services",
+        "label": "SERVICES"
+      },
+      {
+        "id": "about",
+        "label": "ABOUT"
+      },
+      {
+        "id": "process",
+        "label": "HOW WE WORK"
+      },
+      {
+        "id": "contact",
+        "label": "CONTACT"
+      }
+    ],
+    "hero": {
+      "kicker": "CONSTRUCTION • RENOVATION • TECHNICAL WORKS",
+      "prefix": "Built with ",
+      "accent": "quality.",
+      "second": "Made with commitment.",
+      "description": "BENGU CONSTRUCTIONS takes on technical works and renovations, with a focus on quality workmanship, attention to detail and reliable collaboration.",
+      "quote": "REQUEST A QUOTE",
+      "contact": "CONTACT US"
+    },
+    "services": {
+      "kicker": "WHAT WE DO",
+      "title": "Construction & renovation services",
+      "description": "Solutions for homes and business spaces, from individual jobs to complete renovations.",
+      "items": [
+        {
+          "number": "01 / TILING",
+          "title": "Tile installation",
+          "description": "Tile installation in bathrooms, kitchens, floors and wall finishes."
+        },
+        {
+          "number": "02 / BATHROOMS",
+          "title": "Bathroom renovations",
+          "description": "Bathroom upgrades and coordination of the required technical works."
+        },
+        {
+          "number": "03 / INSULATION",
+          "title": "External insulation",
+          "description": "External thermal insulation and waterproofing works, according to the building's needs."
+        },
+        {
+          "number": "04 / MASONRY",
+          "title": "Masonry & plastering",
+          "description": "Masonry construction and repairs, surface preparation and restoration."
+        },
+        {
+          "number": "05 / WATERPROOFING",
+          "title": "Waterproofing",
+          "description": "Moisture-related repairs and protection of surfaces against water."
+        },
+        {
+          "number": "06 / RENOVATION",
+          "title": "General renovations",
+          "description": "Technical works and space upgrades tailored to your needs and budget."
+        }
+      ]
+    },
+    "about": {
+      "kicker": "BENGU CONSTRUCTIONS",
+      "title": "Every project deserves quality work.",
+      "description": "Our goal is to provide practical solutions, clear communication and careful workmanship on every job. We start by discussing your needs and move forward with a clear plan.",
+      "features": [
+        "Clear communication before work begins",
+        "Careful selection of solutions and materials",
+        "Communication at every stage of the project"
+      ],
+      "statement": "Quality lives in the details.",
+      "detail": "Tell us what you need and we'll discuss the right solution for your space."
+    },
+    "process": {
+      "kicker": "FROM FIRST CONTACT TO COMPLETION",
+      "title": "Simple and organised.",
+      "items": [
+        {
+          "number": "01",
+          "title": "Contact",
+          "description": "Tell us about the job and your space's needs."
+        },
+        {
+          "number": "02",
+          "title": "Assessment & quote",
+          "description": "We discuss the options and prepare a quote."
+        },
+        {
+          "number": "03",
+          "title": "Project delivery",
+          "description": "We carry out the work with clear communication and attention to detail."
+        }
+      ]
+    },
+    "contact": {
+      "kicker": "GET IN TOUCH",
+      "title": "Have a project in mind?",
+      "description": "Send us a message to discuss your project and request a quote.",
+      "phoneLabel": "Phone / WhatsApp",
+      "button": "SEND A MESSAGE",
+      "note": "Service by appointment."
+    },
+    "footer": {
+      "rights": "All rights reserved.",
+      "tagline": "Construction • Renovation • Technical works"
+    },
+    "menu": "Menu",
+    "close": "Close menu",
+    "skip": "Skip to content",
+    "area": "Thessaloniki and surrounding areas",
+    "slogan": "Building tomorrow…",
+    "language": "Ελληνικά",
+    "whatsappMessage": "Hello, I would like to request a quote.",
+    "phone": "Call",
+    "metaTitle": "BENGU CONSTRUCTIONS | Construction & Renovation",
+    "metaDescription": "BENGU CONSTRUCTIONS — Construction, renovation and technical works in Thessaloniki and the surrounding areas."
+  }
+}
