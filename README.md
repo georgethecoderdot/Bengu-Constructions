@@ -1,41 +1,53 @@
 # BENGU CONSTRUCTIONS
 
-Δίγλωσση ιστοσελίδα κατασκευών και ανακαινίσεων, βασισμένη στο αρχικό HTML. Astro 5, React 19 και Tailwind CSS 4.
+A bilingual construction and renovation website based on the original HTML. Built with Astro 5, React 19, and Tailwind CSS 4.
 
-## Εκτέλεση στον υπολογιστή σου
+## Getting Started
 
-1. Εγκατάστησε Node.js 22 LTS (ή νεότερο συμβατό LTS) από https://nodejs.org/.
-2. Κάνε extract το ZIP και άνοιξε τον φάκελο `bengu-constructions` στο Visual Studio Code.
-3. Άνοιξε Terminal → New Terminal και εκτέλεσε:
+1. Install Node.js 22 LTS (or a newer compatible LTS version) from https://nodejs.org/.
+2. Extract the ZIP file and open the `bengu-constructions` folder in Visual Studio Code.
+3. Open Terminal → New Terminal and run:
 
 ```bash
 npm install
 npm run dev
 ```
 
-4. Άνοιξε http://localhost:4321/ στον browser. Η ελληνική έκδοση βρίσκεται στο `/` και η αγγλική στο `/en/`.
+4. Open http://localhost:4321/ in your browser. The Greek version is available at `/` and the English version at `/en/`.
 
-## Production build
+## Production Build
 
 ```bash
 npm run build
 npm run preview
 ```
 
-Τα στατικά αρχεία δημιουργούνται στον φάκελο `dist/`. Ανέβασε τα περιεχόμενά του στο web root του hosting (με υποστήριξη directory index). Για εγκατάσταση σε υποφάκελο, όρισε το `base` στο `astro.config.mjs` πριν το build. Δεν απαιτείται database, backend, API key ή `.env`. Η επικοινωνία γίνεται μέσω τηλεφώνου και WhatsApp, όχι μέσω φόρμας που αποθηκεύει δεδομένα.
+The static files are generated in the `dist/` directory. Upload its contents to the web root of your hosting provider, ensuring directory index support.
 
-## Αλλαγές
+For deployment to a subdirectory, configure the `base` property in `astro.config.mjs` before building the project.
 
-- `src/data/content.json`: όλα τα κείμενα, ελληνικά και αγγλικά.
-- `src/data/site.js`: τηλέφωνο και σύνδεσμοι WhatsApp.
-- `src/components/`: React components για τις ενότητες και το μενού, κοινή σύνθεση σε Astro.
-- `src/styles/global.css`: Tailwind CSS, χρώματα και κοινά styles.
-- `public/images/logo.webp`: το πραγματικό λογότυπο, απομονωμένο από το αριστερό μέρος της εικόνας που δόθηκε.
-- `public/images/brand-original.webp`: η αρχική εικόνα χωρίς τροποποίηση.
-- `src/pages/`: routes για τις δύο γλώσσες.
+No database, backend, API keys, or `.env` file are required. Communication is handled through phone calls and WhatsApp rather than a contact form that stores user data.
 
-Πριν δημοσιεύσεις, επιβεβαίωσε το τηλέφωνο, τη διαθεσιμότητα του WhatsApp και την περιοχή εξυπηρέτησης (Θεσσαλονίκη και γύρω περιοχές, όπως αναφέρεται στο αρχικό HTML). Όταν γνωρίζεις το τελικό domain, πρόσθεσε `site` στο Astro config και πλήρη canonical / Open Graph URLs αν χρειάζονται.
+## Customization
 
-## Έλεγχοι
+- `src/data/content.json`: All website content in Greek and English.
+- `src/data/site.js`: Phone number and WhatsApp links.
+- `src/components/`: React components for website sections and navigation, with a shared Astro composition.
+- `src/styles/global.css`: Tailwind CSS, colors, and global styles.
+- `public/images/logo.webp`: The original company logo, extracted from the left side of the provided image.
+- `public/images/brand-original.webp`: The original, unmodified branding image.
+- `src/pages/`: Routes for both language versions.
 
-Το project σχεδιάστηκε για static generation με React hydration μόνο στο μενού. Τα αρχεία και οι σύνδεσμοι ελέγχθηκαν στατικά. Η εγκατάσταση των npm dependencies και το production build δεν εκτελέστηκαν στο περιβάλλον δημιουργίας, επειδή δεν υπήρχε πρόσβαση στο npm registry. Εκτέλεσε τις παραπάνω εντολές τοπικά για τον τελικό έλεγχο. Το πρώτο `npm install` χρειάζεται σύνδεση στο internet και δημιουργεί το `package-lock.json`.
+Before publishing, verify the phone number, WhatsApp availability, and service area (Thessaloniki and surrounding areas, as specified in the original HTML).
+
+Once the final domain is available, add the `site` property to the Astro configuration and configure absolute canonical and Open Graph URLs if necessary.
+
+## Testing and Validation
+
+The project is designed for static site generation, with React hydration applied only to the navigation menu.
+
+All source files and links were statically validated. However, npm dependency installation and the production build were not executed in the original development environment due to restricted access to the npm registry.
+
+Run the commands provided above locally to complete the final validation.
+
+The initial `npm install` requires an internet connection and generates the `package-lock.json` file.
