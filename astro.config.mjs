@@ -3,6 +3,8 @@ import react from '@astrojs/react';
 import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
+    site: 'https://georgethecoderdot.github.io',
+    base: '/Bengu-Constructions',
     integrations: [react()],
     vite: {
         plugins: [tailwindcss()]
