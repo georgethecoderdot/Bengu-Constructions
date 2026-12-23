@@ -42,5 +42,59 @@ export function Contact({ copy }) {
   return <section id="contact" className="section-space contact-gradient border-t border-gold/15"><div className="shell grid items-center gap-10 lg:grid-cols-[1.1fr_.9fr] lg:gap-20"><div><p className="kicker">{contact.kicker}</p><h2 className="section-title">{contact.title}</h2><p className="lead mt-5">{contact.description}</p><p className="mt-6 flex items-center gap-2 text-sm text-stone-400"><Icon name="pin" className="size-4 text-gold"/>{copy.area}</p></div><div className="border border-gold/25 bg-ink p-7 sm:p-9"><p className="kicker">BENGU CONSTRUCTIONS</p><p className="mt-4 text-sm text-stone-400">{contact.phoneLabel}</p><a href={`tel:${phone}`} className="mt-2 flex items-center gap-3 text-[clamp(1.35rem,4vw,2rem)] font-bold text-gold-light hover:text-white"><Icon name="phone" className="size-6 shrink-0"/>{displayPhone}</a><a href={quoteLink(copy.whatsappMessage)} target="_blank" rel="noopener noreferrer" className="btn btn-gold mt-6"><Icon name="message"/>{contact.button}</a><p className="mt-5 text-xs text-stone-400">{contact.note}</p></div></div></section>;
 }
 export function Footer({ copy, year }) {
-  return <><footer className="border-t border-white/10 py-7 text-xs text-stone-400"><div className="shell flex flex-wrap items-center justify-between gap-4 pr-16"><span>© {year} BENGU CONSTRUCTIONS. {copy.footer.rights}</span><span>{copy.footer.tagline}</span></div></footer><a className="fixed right-4 bottom-4 z-30 flex min-h-12 items-center gap-2 rounded-full bg-[#1f9d59] px-4 text-sm font-bold text-white shadow-xl transition hover:bg-[#167c46] sm:right-6 sm:bottom-6" href={whatsapp} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><Icon name="message" className="size-6"/><span className="hidden sm:inline">WhatsApp</span></a></>;
+  return (
+    <>
+      <footer className="border-t border-gold/20 bg-ink py-8 pb-24 text-sm text-stone-400 lg:pb-8">
+        <div className="shell flex flex-col items-center gap-6 text-center lg:flex-row lg:justify-between lg:pr-36 lg:text-left">
+
+          <div className="flex flex-col gap-1">
+            <p className="font-bold tracking-wide text-gold">
+              BENGU CONSTRUCTIONS
+            </p>
+
+            <p className="text-xs">
+              © {year} BENGU CONSTRUCTIONS. {copy.footer.rights}
+            </p>
+          </div>
+
+          <p className="text-xs leading-relaxed">
+            {copy.footer.tagline}
+          </p>
+
+          <div className="flex shrink-0 items-center justify-center gap-1.5 text-xs">
+            <span>Made with</span>
+
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              className="size-4 text-red-500"
+              role="img"
+              aria-label="love"
+            >
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+            </svg>
+
+            <span>by</span>
+
+            <span className="font-semibold text-gold">
+              Diakos
+            </span>
+          </div>
+
+        </div>
+      </footer>
+
+      <a
+        className="fixed right-4 bottom-4 z-30 flex min-h-12 items-center gap-2 rounded-full bg-[#1f9d59] px-4 text-sm font-bold text-white shadow-xl transition hover:bg-[#167c46] sm:right-6 sm:bottom-6"
+        href={whatsapp}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="WhatsApp"
+      >
+        <Icon name="message" className="size-6" />
+        <span className="hidden sm:inline">WhatsApp</span>
+      </a>
+    </>
+  );
 }
